@@ -1,3 +1,4 @@
+import { prunedBlogSlugs } from './pruned-articles';
 import { accountingArticleDetail, accountingArticlePost } from './accounting-article';
 import { dailyBlogPosts, dailyBlogDetails } from './daily-blog-batch';
 import { august19Topics, august19Details } from './blog-august19';
@@ -100,7 +101,7 @@ export const services = [
     "firstWeek": ["Practice on a redacted sample", "Review errors line by line", "Start with a limited live batch"]
   }
 ] as const;
-export const blogPosts = [
+export const blogPosts = ([
   ...november24BlogPosts,
   ...november23BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november20BlogPosts, ...november19BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...october28BlogPosts, ...october27BlogPosts, ...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts,
   ...october13BlogPosts,
@@ -183,7 +184,7 @@ export const blogPosts = [
     "excerpt": "Set calendar, inbox, meeting, and follow-up rules before handing executive support to a Filipino assistant.",
     "minutes": 10
   }
-] as const;
+] as const).filter(post => !prunedBlogSlugs.has(post.slug));
 
 export const guideBodies = {
   'Filipino-outsource-staffing-planning': {

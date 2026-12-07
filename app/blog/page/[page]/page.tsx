@@ -1,5 +1,4 @@
 import type { CSSProperties } from 'react';
-import { FeaturedComparison } from '../../FeaturedComparison';
 import { notFound } from 'next/navigation';
 import { Header, Footer, PageHero } from '../../../components';
 import { blogPosts, blogDetails, site } from '../../../data';
@@ -52,7 +51,6 @@ export default async function BlogPage({ params }: { params: Promise<{ page: str
               <p>Page {n} of {pages}. Every guide stays available at its original URL.</p>
               <span>{posts.length} guides on this page</span>
             </div>
-            {n === 2 ? <FeaturedComparison /> : null}
             <div className="fo-posts" style={{ marginTop: n === 2 ? 24 : 0 }}>
               {posts.map((post, index) => {
                 const date = publication(post.slug);

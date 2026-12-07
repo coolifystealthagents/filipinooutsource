@@ -1,3 +1,4 @@
+import { prunedResearchSlugs } from './pruned-articles';
 export type FleetService = { slug: string; title: string; desc: string; tasks: readonly string[]; controls: readonly string[]; firstWeek: readonly string[] };
 export type ResearchPost = {
   slug: string;
@@ -451,7 +452,7 @@ export const fleetServices: readonly FleetService[] = [
   { slug: 'healthcare-administration', title: 'Healthcare Administration', desc: "Support non-clinical scheduling and document follow-up while clinicians retain patient-care decisions.", tasks: ["Schedule approved visits", "Follow up on documents", "Route patient requests"], controls: ["Clinicians own care decisions", "Restrict patient data", "Escalate privacy issues"], firstWeek: ["Map one admin queue", "Practice redacted cases", "Review routing and access"] }
 ];
 
-export const researchPosts: readonly ResearchPost[] = [
+export const researchPosts: readonly ResearchPost[] = ([
   ...november24ResearchPosts,
   ...november23ResearchPosts, ...november22ResearchPosts, ...november21ResearchPosts, ...november20ResearchPosts, ...november19ResearchPosts, ...november18ResearchPosts, ...november17ResearchPosts, ...november16ResearchPosts, ...november11ResearchPosts, ...november10ResearchPosts, ...november09ResearchPosts, ...november08ResearchPosts, ...november07ResearchPosts, ...november06ResearchPosts, ...november05ResearchPosts, ...november04ResearchPosts, ...november03ResearchPosts, ...november02ResearchPosts, ...november01ResearchPosts, ...october28ResearchPosts, ...october27ResearchPosts, ...october26ResearchPosts, ...october25ResearchPosts, ...october22ResearchPosts,
   ...october13ResearchPosts,
@@ -786,5 +787,5 @@ export const researchPosts: readonly ResearchPost[] = [
   ...dailyResearchBatchAugust10.map(makeDailyResearchPost),
   ...dailyResearchBatchAugust09.map(makeDailyResearchPost),
   ...dailyResearchBatch.map(makeDailyResearchPost)
-];
+]).filter(post => !prunedResearchSlugs.has(post.slug));
 export const postsPerPage = 10;
