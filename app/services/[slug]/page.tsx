@@ -3,6 +3,7 @@ import { Header, Footer, CTA, JsonLd } from '../../components';
 import { fleetServices } from '../../fleet-data';
 import { servicePhotography } from '../../service-photography';
 import { site } from '../../data';
+import { operatingExamples } from '../operating-examples';
 
 const base = `https://${site.domain.toLowerCase()}`;
 
@@ -147,6 +148,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const profile = roleProfiles[service.slug];
+  const example = operatingExamples[service.slug];
   const url = `${base}/services/${service.slug}`;
   const role = service.title.toLowerCase();
   const serviceIndex = fleetServices.findIndex((item) => item.slug === service.slug);
@@ -242,6 +244,15 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             </div>
             <a className="btn secondary" href="/blog/Filipino-outsource-staffing-onboarding-checklist">Read the onboarding checklist ↗</a>
           </section>
+
+          {example && (
+            <section className="article-section scenario-card" aria-labelledby="operating-example">
+              <p className="fo-eyebrow fo-eyebrow--plain">Illustrative example</p>
+              <h2 id="operating-example">{example.title}</h2>
+              <p>{example.intake}</p>
+              <p>{example.handoff}</p>
+            </section>
+          )}
 
           <section className="article-section scenario-card">
             <p className="fo-eyebrow fo-eyebrow--plain">Buyer readiness</p>

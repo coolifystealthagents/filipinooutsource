@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react';
 import { Header, Footer, PageHero, SectionHead, CTA } from '../components';
 import { catalog } from '../design-content';
 import { servicePhotography } from '../service-photography';
+import styles from './roles.module.css';
 
 export const metadata = { title: 'Services', alternates: { canonical: '/services' } };
 
@@ -17,6 +18,13 @@ const roleTags: Record<string, string> = {
   'property-management-support': 'Property',
   'healthcare-administration': 'Healthcare',
 };
+
+const departments = [
+  { id: 'leadership-and-people', title: 'Leadership and people', roles: ['executive-assistance', 'recruitment-coordination'] },
+  { id: 'customer-and-commerce', title: 'Customer and commerce', roles: ['customer-support-operations', 'ecommerce-operations'] },
+  { id: 'growth-operations', title: 'Growth operations', roles: ['digital-marketing-support', 'sales-development-support'] },
+  { id: 'back-office', title: 'Back-office and industry support', roles: ['bookkeeping-support', 'data-processing-support', 'property-management-support', 'healthcare-administration'] },
+];
 
 const briefing = [
   {
@@ -62,8 +70,14 @@ export default function Services() {
               <p>Ten roles across executive, customer, finance, people, marketing, commerce, revenue, data, property, and healthcare operations.</p>
               <a href="/contact-us">Not sure where to start? Talk it through ↗</a>
             </div>
-            <div className="fo-roles fo-roles--two">
-              {catalog.map((service, index) => (
+            <nav className={styles.departmentLinks} aria-label="Role categories">
+              {departments.map(({ id, title }) => <a key={id} href={`#${id}`}>{title}</a>)}
+            </nav>
+            {departments.map(({ id, title, roles }) => (
+              <section className={styles.department} key={id} aria-labelledby={id}>
+                <h3 id={id}>{title}</h3>
+                <div className="fo-roles fo-roles--two">
+              {catalog.filter(({ slug }) => roles.includes(slug)).map((service, index) => (
                 <article
                   className="fo-role-card"
                   key={service.slug}
@@ -77,7 +91,7 @@ export default function Services() {
                     <span className="fo-role-tag">{roleTags[service.slug] || 'Operations'}</span>
                   </a>
                   <div className="fo-role-body">
-                    <h3><a href={`/services/${service.slug}`}>{service.title}</a></h3>
+                    <h4 className={styles.roleTitle}><a href={`/services/${service.slug}`}>{service.title}</a></h4>
                     <p>{service.desc}</p>
                     <ul className="fo-role-list">
                       {service.tasks.slice(0, 3).map((task) => <li key={task}>{task}</li>)}
@@ -89,7 +103,9 @@ export default function Services() {
                   </div>
                 </article>
               ))}
-            </div>
+                </div>
+              </section>
+            ))}
           </div>
         </section>
 
