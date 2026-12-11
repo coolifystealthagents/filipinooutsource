@@ -1,3 +1,4 @@
+import { serviceOperatingGuide } from "../service-operating-guide";
 import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
 import { fleetServices } from '../../fleet-data';
@@ -145,6 +146,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function Service({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const guide = serviceOperatingGuide[slug];
+
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const profile = roleProfiles[service.slug];
@@ -245,12 +248,15 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             <a className="btn secondary" href="/blog/Filipino-outsource-staffing-onboarding-checklist">Read the onboarding checklist ↗</a>
           </section>
 
-          {example && (
+          {(example || guide) && (
             <section className="article-section scenario-card" aria-labelledby="operating-example">
               <p className="fo-eyebrow fo-eyebrow--plain">Illustrative example</p>
-              <h2 id="operating-example">{example.title}</h2>
-              <p>{example.intake}</p>
-              <p>{example.handoff}</p>
+              <h2 id="operating-example">{example?.title ?? guide?.title}</h2>
+              {example && <><p>{example.intake}</p><p>{example.handoff}</p></>}
+              {guide && <>
+                {example && <h3>{guide.title}</h3>}
+                <p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p>
+              </>}
             </section>
           )}
 
@@ -274,7 +280,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           <section className="article-section service-faq" id="questions">
             <p className="fo-eyebrow fo-eyebrow--plain">Common questions</p>
             <h2>{service.title} FAQs</h2>
-            {faqs.map(([question, answer]) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}
+            {faqs.map(([question, answer]) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}{guide && <article><h3>{guide.question}</h3><p>{guide.answer}</p></article>}
           </section>
 
           <section className="related-card">
