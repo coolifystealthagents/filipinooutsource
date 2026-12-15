@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/2026-12-15/before-outsourcing-to-the-philippines.md",
+  "before_sha256": "350ab5dece09f0631c55e734a454e4df2e2052be25b3c0f91396c131a1d6c159",
+  "audit_path": "publishing/humanizer/outsourcing-to-the-philippines-audit.md",
+  "final_sha256": "73ab13a1b18cae3b008de10c540b22ef43f66d114c601be3d28340c56fff612e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "outsourcing to the philippines",
+    "Why the Philippines is a preferred outsourcing destination",
+    "Key advantages of outsourcing to the Philippines",
+    "Overview of Remote Workmate and similar platforms",
+    "Common business roles outsourced to the Philippines",
+    "How outsourcing enhances business scalability",
+    "Considerations before choosing the Philippines for outsourcing",
+    "FAQ: Common questions about outsourcing to the Philippines"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
