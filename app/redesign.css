@@ -1649,7 +1649,7 @@ main {
   backdrop-filter: blur(6px);
 }
 
-.fo-post-body {
+.fo-post-card .fo-post-body {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -1665,7 +1665,7 @@ main {
   text-transform: uppercase;
 }
 
-.fo-post-body h3 {
+.fo-post-card .fo-post-body h3 {
   margin: 9px 0 9px;
   font-size: 19px;
   font-weight: 700;
@@ -1673,18 +1673,18 @@ main {
   letter-spacing: -0.03em;
 }
 
-.fo-post-body h3 a {
+.fo-post-card .fo-post-body h3 a {
   color: var(--fo-ink);
 }
 
-.fo-post-body p {
+.fo-post-card .fo-post-body p {
   margin: 0 0 18px;
   color: var(--fo-muted);
   font-size: 13px;
   line-height: 1.6;
 }
 
-.fo-post-body .fo-link {
+.fo-post-card .fo-post-body .fo-link {
   margin-top: auto;
   font-size: 12px;
 }
