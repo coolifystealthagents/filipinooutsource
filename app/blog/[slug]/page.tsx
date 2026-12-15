@@ -46,11 +46,37 @@ function ArticleBanner({ banner }: { banner: any }) {
       <p className="article-kicker">{banner.eyebrow}</p>
       <h2>{banner.title}</h2>
       <p>{banner.text}</p>
-      <a className="btn primary" href={banner.href} data-acr-track="blog-slug-action">{banner.cta}</a>
+      <a className="btn primary article-banner-cta" href={banner.href} data-acr-track="blog-slug-action">{banner.cta}</a>
     </aside>
   );
 }
 
+
+function ProviderTable({ table }: { table: any }) {
+  return (
+    <section className="article-section">
+      <h2 id={slugify(table.title)}>{table.title}</h2>
+      <p>{table.intro}</p>
+      <div className="wide-table-wrap" role="region" aria-label={table.title} tabIndex={0}>
+        <table className="article-task-table provider-table">
+          <thead>
+            <tr>{table.headers.map((header: string) => <th scope="col" key={header}>{header}</th>)}</tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row: any) => (
+              <tr key={row.name}>
+                <th scope="row"><a href={row.url} target="_blank" rel="noreferrer">{row.name}</a></th>
+                <td>{row.service}</td>
+                <td>{row.fit}</td>
+                <td>{row.use}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
 
 type InlineAnchor = { phrase: string; href: string; external?: boolean };
 function LinkedParagraph({ paragraph, anchors }: { paragraph: string; anchors: InlineAnchor[] }) {
@@ -74,16 +100,20 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
 
   if (detail) {
     const faqItems = detail.faqs || [];
+    const faqTitle = detail.faqTitle || 'Questions buyers ask';
+    const sectionTitles = (detail.sections || []).map((section: any) => section.title);
     const tocLabels = [
       'Short answer',
       'What to settle first',
-      ...(detail.sections || []).map((section: any) => section.title),
+      ...sectionTitles.slice(0, 1),
+      detail.providerTable?.title,
+      ...sectionTitles.slice(1),
       pilotFormat ? detail.decisionTable?.title : undefined,
       detail.metrics?.title,
       detail.comparisonTitle || (detail.comparison ? 'Compare the choices' : undefined),
       ...(detail.scripts || []).map((script: any) => script.title),
       detail.scenario?.title,
-      faqItems.length ? 'Questions buyers ask' : undefined,
+      faqItems.length ? faqTitle : undefined,
       detail.sources?.length ? 'Sources and further reading' : undefined,
       detail.tags?.length ? 'Tags' : undefined,
       detail.related ? 'Keep planning' : undefined,
@@ -151,10 +181,10 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                 <h1>{post.title}</h1>
                 <p className="lead">{post.excerpt}</p>
                 <p className="byline">By {site.brand} Editorial Team · Published <time dateTime={detail.datePublished || '2026-07-22'}>{formatReaderDate(detail.datePublished || '2026-07-22')}</time>{detail.dateModified && detail.dateModified !== detail.datePublished ? <> · Updated <time dateTime={detail.dateModified}>{formatReaderDate(detail.dateModified)}</time></> : null} · {post.minutes} min read</p>
-                <div className="mobile-toc-slot"><ActiveTableOfContents items={toc} title="In this article" className="toc-card" titleClassName="article-kicker" /></div>
                 <figure className="article-hero-image"><img src={heroImage.src} alt={heroImage.alt} /><figcaption>{heroImage.caption}</figcaption></figure>
                 {pilotFormat && detail.editorialChecks && <div className="pilot-trust-strip" aria-label="Editorial checks">{detail.editorialChecks.map((item: string) => <span key={item}>{item}</span>)}</div>}
               </header>
+              <div className="mobile-toc-slot"><ActiveTableOfContents items={toc} title="In this article" className="toc-card" titleClassName="article-kicker" /></div>
               <div className="article-grid">
                 <aside className="article-sidebar" aria-label="Article navigation">
                   <ActiveTableOfContents items={toc} title="In this article" className="toc-card" titleClassName="article-kicker" />
@@ -165,8 +195,8 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                   {detail.lead && <p className="article-intro">{detail.lead}</p>}
                   {pilotFormat && detail.summaryCards && <section className="pilot-summary-cards" aria-label="Article summary">{detail.summaryCards.map((card: any) => <article key={card.label}><span>{card.label}</span><strong>{card.value}</strong><p>{card.note}</p></article>)}</section>}
                   {articleBanners?.[0] && <ArticleBanner banner={articleBanners[0]} />}
-                  <section id="short-answer" className={pilotFormat ? "evidence-card pilot-key-card" : "evidence-card"}>
-                    <p className="article-kicker">Short answer</p>
+                  <section className={pilotFormat ? "evidence-card pilot-key-card" : "evidence-card"}>
+                    <h2 id="short-answer" className="article-kicker">Short answer</h2>
                     <p>{detail.shortAnswer}</p>
                     <h2 id="what-to-settle-first">What to settle first</h2>
                     <ul>{(detail.takeaways || []).map((item: string) => <li key={item}>{item}</li>)}</ul>
@@ -176,30 +206,31 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                     const bannerIndex = bannerPositions.get(index);
                     return (
                       <div key={section.title}>
-                        <section id={slugify(section.title)} className="article-section">
-                          <h2>{section.title}</h2>
+                        <section className="article-section">
+                          <h2 id={slugify(section.title)}>{section.title}</h2>
                           {section.paragraphs.map((paragraph: string) => <LinkedParagraph key={paragraph} paragraph={paragraph} anchors={inlineAnchors} />)}
                           {section.steps && <div className="article-steps">{section.steps.map((step: any) => <article key={step.label}><span>{step.label}</span><h3>{step.title}</h3><p>{step.body}</p></article>)}</div>}
                           {strictAccounting && index === 0 && detail.chart && <figure className="article-data-figure"><img src={detail.chart.src} alt={detail.chart.alt} /><figcaption><strong>{detail.chart.caption}</strong><span>{detail.chart.methods}</span></figcaption></figure>}
                           {strictAccounting && index === 2 && detail.taskTable && <div className="wide-table-wrap" role="region" aria-label={detail.taskTable.caption} tabIndex={0}><p className="table-scroll-cue">Swipe or scroll sideways to see every column.</p><table className="article-task-table"><caption>{detail.taskTable.caption}</caption><thead><tr>{detail.taskTable.headers.map((header: string) => <th scope="col" key={header}>{header}</th>)}</tr></thead><tbody>{detail.taskTable.rows.map((row: string[]) => <tr key={row[0]}>{row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cell}>{cell}</th> : <td key={cell}>{cell}</td>)}</tr>)}</tbody></table></div>}
                           {strictAccounting && index === 6 && detail.expertQuote && <figure className="expert-quote"><p className="article-kicker">{detail.expertQuote.label}</p><blockquote>"{detail.expertQuote.quote}"</blockquote><figcaption><a href={detail.expertQuote.href} target="_blank" rel="noreferrer">{detail.expertQuote.attribution}</a></figcaption></figure>}
                         </section>
+                        {index === 1 && detail.providerTable && <ProviderTable table={detail.providerTable} />}
                         {bannerIndex !== undefined && articleBanners?.[bannerIndex] && <ArticleBanner banner={articleBanners[bannerIndex]} />}
                       </div>
                     );
                   })}
 
-                  {pilotFormat && detail.decisionTable && <section id={slugify(detail.decisionTable.title)} className="article-section"><h2>{detail.decisionTable.title}</h2><p>{detail.decisionTable.intro}</p><div className="pilot-decision-table"><div className="comparison-row comparison-head">{detail.decisionTable.headers.map((header: string) => <span key={header}>{header}</span>)}</div>{detail.decisionTable.rows.map((row: string[]) => <div className="comparison-row" key={row[0]}>{row.map((cell: string, index: number) => index === 0 ? <strong key={cell}>{cell}</strong> : <span key={cell}>{cell}</span>)}</div>)}</div></section>}
-                  {detail.metrics && <section id={slugify(detail.metrics.title)} className="article-section"><h2>{detail.metrics.title}</h2><p>{detail.metrics.intro}</p><div className="metric-grid">{detail.metrics.items.map((item: any) => <article key={item.label}><strong>{item.value}</strong><h3>{item.label}</h3><p>{item.note}</p></article>)}</div><p className="metric-note">{detail.metrics.note}</p></section>}
-                  {detail.comparison && <section id={slugify(detail.comparisonTitle || 'Compare the choices')} className="article-section"><h2>{detail.comparisonTitle || 'Compare the choices'}</h2><div className="comparison-table"><div className="comparison-row comparison-head"><span>Question</span><span>Weak answer</span><span>Useful answer</span></div>{detail.comparison.map((row: any) => <div className="comparison-row" key={row.question}><strong>{row.question}</strong><span>{row.weak}</span><span>{row.useful}</span></div>)}</div></section>}
-                  {detail.scripts?.map((script: any) => <section className="script-card" id={slugify(script.title)} key={script.title}><h2>{script.title}</h2><blockquote>{script.quote}</blockquote><p>{script.note}</p></section>)}
-                  {detail.scenario && <section id={slugify(detail.scenario.title)} className="article-section scenario-card"><h2>{detail.scenario.title}</h2>{detail.scenario.paragraphs.map((paragraph: string) => <LinkedParagraph key={paragraph} paragraph={paragraph} anchors={inlineAnchors} />)}</section>}
+                  {pilotFormat && detail.decisionTable && <section className="article-section"><h2 id={slugify(detail.decisionTable.title)}>{detail.decisionTable.title}</h2><p>{detail.decisionTable.intro}</p><div className="pilot-decision-table"><div className="comparison-row comparison-head">{detail.decisionTable.headers.map((header: string) => <span key={header}>{header}</span>)}</div>{detail.decisionTable.rows.map((row: string[]) => <div className="comparison-row" key={row[0]}>{row.map((cell: string, index: number) => index === 0 ? <strong key={cell}>{cell}</strong> : <span key={cell}>{cell}</span>)}</div>)}</div></section>}
+                  {detail.metrics && <section className="article-section"><h2 id={slugify(detail.metrics.title)}>{detail.metrics.title}</h2><p>{detail.metrics.intro}</p><div className="metric-grid">{detail.metrics.items.map((item: any) => <article key={item.label}><strong>{item.value}</strong><h3>{item.label}</h3><p>{item.note}</p></article>)}</div><p className="metric-note">{detail.metrics.note}</p></section>}
+                  {detail.comparison && <section className="article-section"><h2 id={slugify(detail.comparisonTitle || 'Compare the choices')}>{detail.comparisonTitle || 'Compare the choices'}</h2><div className="comparison-table"><div className="comparison-row comparison-head"><span>Question</span><span>Weak answer</span><span>Useful answer</span></div>{detail.comparison.map((row: any) => <div className="comparison-row" key={row.question}><strong>{row.question}</strong><span>{row.weak}</span><span>{row.useful}</span></div>)}</div></section>}
+                  {detail.scripts?.map((script: any) => <section className="script-card" key={script.title}><h2 id={slugify(script.title)}>{script.title}</h2><blockquote>{script.quote}</blockquote><p>{script.note}</p></section>)}
+                  {detail.scenario && <section className="article-section scenario-card"><h2 id={slugify(detail.scenario.title)}>{detail.scenario.title}</h2>{detail.scenario.paragraphs.map((paragraph: string) => <LinkedParagraph key={paragraph} paragraph={paragraph} anchors={inlineAnchors} />)}</section>}
 
-                  {faqItems.length > 0 && <section id="questions-buyers-ask" className="article-section"><h2>Questions buyers ask</h2><div className="faq-stack">{faqItems.map((faq: any) => <article key={faq.question}><h3>Q: {faq.question}</h3><p>A: {faq.answer}</p></article>)}</div></section>}
+                  {faqItems.length > 0 && <section className="article-section"><h2 id={slugify(faqTitle)}>{faqTitle}</h2><div className="faq-stack">{faqItems.map((faq: any) => <article key={faq.question}><h3>Q: {faq.question}</h3><p>A: {faq.answer}</p></article>)}</div></section>}
                   {articleBanners?.[2] && <ArticleBanner banner={articleBanners[2]} />}
-                  {detail.sources?.length > 0 && <section id="sources-and-further-reading" className="article-section"><h2>Sources and further reading</h2><ul className="source-list">{detail.sources.map((source: any) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label || source.name || source.url}</a></li>)}</ul></section>}
-                  {detail.tags && <section id="tags" className="article-tags" aria-label="Article tags"><h2>Tags</h2><div>{detail.tags.map((tag: string) => <span key={tag}>{tag}</span>)}</div></section>}
-                  {detail.related && <section id="keep-planning" className="related-card"><h2>Keep planning</h2><div>{detail.related.map((item: any) => <a href={item.href} key={item.href}>{item.label}<span>Read next</span></a>)}</div></section>}
+                  {detail.sources?.length > 0 && <section className="article-section"><h2 id="sources-and-further-reading">Sources and further reading</h2><ul className="source-list">{detail.sources.map((source: any) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label || source.name || source.url}</a></li>)}</ul></section>}
+                  {detail.tags && <section className="article-tags" aria-label="Article tags"><h2 id="tags">Tags</h2><div>{detail.tags.map((tag: string) => <span key={tag}>{tag}</span>)}</div></section>}
+                  {detail.related && <section className="related-card"><h2 id="keep-planning">Keep planning</h2><div>{detail.related.map((item: any) => <a href={item.href} key={item.href}>{item.label}<span>Read next</span></a>)}</div></section>}
                 </div>
               </div>
             </div>

@@ -54,7 +54,8 @@ export default async function BlogPage({ params }: { params: Promise<{ page: str
             <div className="fo-posts" style={{ marginTop: n === 2 ? 24 : 0 }}>
               {posts.map((post, index) => {
                 const date = publication(post.slug);
-                const photo = editorialPhotography[(index + n - 1) % editorialPhotography.length];
+                const fallbackPhoto = editorialPhotography[(index + n - 1) % editorialPhotography.length];
+                const photo = 'image' in post && post.image ? { src: post.image, alt: post.title } : fallbackPhoto;
                 return (
                   <a
                     className="fo-post-card"

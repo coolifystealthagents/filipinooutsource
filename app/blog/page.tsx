@@ -20,6 +20,7 @@ export default function Blog() {
   const [featured, ...rest] = posts;
   const featuredDate = featured ? publication(featured.slug) : undefined;
   const featuredPhoto = editorialPhotography[0];
+  const featuredImage = featured && 'image' in featured && featured.image ? featured.image : featuredPhoto?.src;
 
   return (
     <>
@@ -45,7 +46,7 @@ export default function Blog() {
             {featured ? (
               <a className="fo-feature" href={`/blog/${featured.slug}`} data-reveal>
                 <div className="fo-feature-media">
-                  <img src={featuredPhoto.src} alt={featuredPhoto.alt} loading="eager" />
+                  <img src={featuredImage} alt={featuredPhoto?.alt || featured.title} loading="eager" />
                 </div>
                 <div className="fo-feature-copy">
                   <span className="fo-post-meta">Featured guide · {featured.minutes} min read</span>
@@ -64,7 +65,8 @@ export default function Blog() {
             <div className="fo-posts">
               {rest.map((post, index) => {
                 const date = publication(post.slug);
-                const photo = editorialPhotography[(index + 1) % editorialPhotography.length];
+                const fallbackPhoto = editorialPhotography[(index + 1) % editorialPhotography.length];
+                const photo = 'image' in post && post.image ? { src: post.image, alt: post.title } : fallbackPhoto;
                 return (
                   <a
                     className="fo-post-card"
