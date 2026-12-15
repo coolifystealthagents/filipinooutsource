@@ -1,0 +1,62 @@
+{
+  "bookkeeping-support": {
+    "title": "Reconcile a work queue at the bookkeeping cutoff",
+    "body": "Sample a routine transaction, a suspected duplicate, and a record arriving after cutoff. Compare the approved source, preparation status, and accounting owner before adding the items to the reviewer’s list. Keep proposed corrections and posted entries distinct in the handoff.",
+    "question": "When should an item stay in the exception list?",
+    "answer": "Keep it open when the source is incomplete or accounting has not approved the treatment. Assign the owner and next check date."
+  },
+  "customer-support-operations": {
+    "title": "Compare how two shifts handled the same type of case",
+    "body": "Review one resolved ticket and one awaiting a decision under the same support policy. Check the evidence behind each status and where the customer’s last update is recorded. Give the support manager any inconsistent handling that needs coaching or a policy decision.",
+    "question": "What should the next support shift receive?",
+    "answer": "Include unresolved cases with their last confirmed status, promised follow-up, and named escalation owner."
+  },
+  "data-processing-support": {
+    "title": "Show which records a processing rule excluded",
+    "body": "Start with approved source data and one sample group containing incomplete values. Compare input and output counts and identify each exclusion by reason. Preserve the original references so the reviewer can test a proposed correction before expanding the next batch.",
+    "question": "How should rejected records be reported?",
+    "answer": "List their source IDs, reason for rejection, and who owns the correction. Keep batch totals and the rule version with the report."
+  },
+  "digital-marketing-support": {
+    "title": "Review a campaign asset against the approved brief",
+    "body": "Check the draft, source claim, destination link, and channel-specific approval before a scheduled handoff. If a promotion or date changed, show which versions are still queued. Give the marketing owner the decision needed and the places to verify after publication.",
+    "question": "What should a campaign handoff record?",
+    "answer": "Record the approved asset version, scheduled destinations, and outstanding decisions. The marketing owner approves publication and commercial claims."
+  },
+  "ecommerce-operations": {
+    "title": "Keep the status of each item visible in a split order",
+    "body": "Review an order with one item awaiting inventory and another attached to a shipment. Record which source confirmed each state and the last approved customer message. Assign the open issue to its owner before marking any part of the order complete.",
+    "question": "How should an order exception be reported at shift change?",
+    "answer": "List the order lines, last confirmed fulfillment event, current decisions, and next check times in the same record."
+  },
+  "executive-assistance": {
+    "title": "Prepare a handoff that the executive can scan quickly",
+    "body": "Choose one calendar conflict and one open decision from the inbox. Record the latest source, available next actions, and the owner who can approve them. Summarize the time-sensitive items first and link the original records for anyone who needs context.",
+    "question": "What should an executive see before a busy day?",
+    "answer": "Show confirmed commitments, outstanding approvals, and the person responsible for each follow-up. Separate tentative holds from booked items."
+  },
+  "healthcare-administration": {
+    "title": "Verify administrative routing for an incomplete request",
+    "body": "Use a fictional request with a missing appointment or referral field. Check what the approved intake process captures and where an administrative follow-up belongs. Keep clinical questions with the designated care team and leave a record of the handoff in the authorized system.",
+    "question": "How should staff handle a message that needs clinical review?",
+    "answer": "Use the organization’s designated route, record the administrative handoff, and leave the clinical decision with the authorized care team."
+  },
+  "property-management-support": {
+    "title": "Track a work order that changes responsibility",
+    "body": "Review a maintenance request whose next step moves from intake to an approved vendor. Confirm the property and unit references, the vendor acknowledgment, and the tenant update allowed by policy. Keep budget or priority decisions visible with the property manager.",
+    "question": "What should a maintenance handoff include?",
+    "answer": "Record the work-order reference, latest confirmed status, vendor and manager ownership, and the next tenant update."
+  },
+  "recruitment-coordination": {
+    "title": "Check an interview handoff after the panel changes",
+    "body": "Compare the candidate’s confirmed time with the revised panel and interview instructions. Record which invitations need reissue and whether the candidate received the approved update. Keep feedback references in the authorized system and decisions with the hiring owner.",
+    "question": "What should be tracked when an interview is rescheduled?",
+    "answer": "Keep the original and new times, panel confirmations, and the approved candidate communication. Give the hiring coordinator the remaining actions."
+  },
+  "sales-development-support": {
+    "title": "Give a rep enough evidence to accept a lead",
+    "body": "Take a representative prospect record and compare the approved qualification fields with the last interaction. Keep unanswered fit questions and contact restrictions visible. At handoff, name the assigned rep and the exact next action the rep can confirm.",
+    "question": "What makes a lead handoff reviewable?",
+    "answer": "Include the source, documented qualification facts, and unanswered questions. Keep the requested next step and its assigned owner in the same record."
+  }
+}

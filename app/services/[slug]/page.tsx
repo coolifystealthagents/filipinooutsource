@@ -1,3 +1,4 @@
+import serviceReviews from "../service-reviews.json";
 import { serviceOperatingGuide } from "../service-operating-guide";
 import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
@@ -147,6 +148,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function Service({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const guide = serviceOperatingGuide[slug];
+  const review = serviceReviews[slug as keyof typeof serviceReviews];
 
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
@@ -255,7 +257,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
               {example && <><p>{example.intake}</p><p>{example.handoff}</p></>}
               {guide && <>
                 {example && <h3>{guide.title}</h3>}
-                <p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p>
+                <p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p><h3 data-assistant-review="">{review.title}</h3><p>{review.body}</p>
               </>}
             </section>
           )}
@@ -280,7 +282,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           <section className="article-section service-faq" id="questions">
             <p className="fo-eyebrow fo-eyebrow--plain">Common questions</p>
             <h2>{service.title} FAQs</h2>
-            {faqs.map(([question, answer]) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}{guide && <article><h3>{guide.question}</h3><p>{guide.answer}</p></article>}
+            {faqs.map(([question, answer]) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}{guide && <article><h3>{guide.question}</h3><p>{guide.answer}</p></article>}<article data-assistant-review-faq=""><h3>{review.question}</h3><p>{review.answer}</p></article>
           </section>
 
           <section className="related-card">
