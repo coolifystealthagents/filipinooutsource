@@ -40,7 +40,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           data-domain="filipinooutsource.com"
           strategy="afterInteractive"
         />
-      </body>
+      <PostCoverAssets /></body>
     </html>
   );
 }
+
+import PostCoverAssets from "./PostCoverAssets";
