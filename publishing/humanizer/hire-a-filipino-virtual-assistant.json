@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/2026-12-16/before-hire-a-filipino-virtual-assistant.md",
+  "before_sha256": "717486ca7c51238fd162eeb7a487fc5cdfa3ea510dfcc02730e1dbd10d3c1f6e",
+  "audit_path": "publishing/humanizer/hire-a-filipino-virtual-assistant-audit.md",
+  "final_sha256": "174117cdacfe4d7192baec7f8c262a07069d25e757e17538fa0a5edf166768f9",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "hire a filipino virtual assistant",
+    "Reasons to hire a Filipino virtual assistant",
+    "Key skills and roles of Filipino VAs",
+    "Where to find and hire Filipino virtual assistants",
+    "Cost considerations and value proposition",
+    "Tips for managing and working with Filipino VAs",
+    "Common challenges and solutions",
+    "FAQ: How to hire and manage a Filipino virtual assistant"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
