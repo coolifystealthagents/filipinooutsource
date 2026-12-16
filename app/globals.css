@@ -321,3 +321,19 @@ body{background:var(--ph-cream);color:var(--ph-ink)}
 /* Contrast for editorial labels, controls and section headings */
 html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article.section > div.container.article-frame > div.article-grid > aside.article-sidebar > div.active-toc.toc-card > nav.active-toc-desktop > h2.article-kicker{color:#32685a!important}
 html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article.section > div.container.article-frame > div.article-grid > div.article-wrap > div.fo-post-body > div > section.article-section > figure.expert-quote > p.article-kicker{color:#32685a!important}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"]:is([href$="filipinooutsource.com/"],[href$="filipinooutsource.com"])) body main figure.fo-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog"]) body main figure.fo-pagehero-media > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog/filipino-virtual-assistant-hiring-guide"]) body main figure.article-hero-image > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog/outsource-accounting-to-philippines"]) body main figure.article-hero-image > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog/outsourcing-to-the-philippines"]) body main figure.article-hero-image > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/research"]) body main figure.fo-pagehero-media > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/services"]) body main figure.fo-pagehero-media > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root:has(link[rel="canonical"]:is([href$="filipinooutsource.com/"],[href$="filipinooutsource.com"])) body main figure.fo-hero-photo,
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog"]) body main figure.fo-pagehero-media,
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog/filipino-virtual-assistant-hiring-guide"]) body main figure.article-hero-image,
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog/outsource-accounting-to-philippines"]) body main figure.article-hero-image,
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/blog/outsourcing-to-the-philippines"]) body main figure.article-hero-image,
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/research"]) body main figure.fo-pagehero-media,
+html:root:has(link[rel="canonical"][href$="filipinooutsource.com/services"]) body main figure.fo-pagehero-media{border-bottom:0!important;padding-bottom:0!important}
