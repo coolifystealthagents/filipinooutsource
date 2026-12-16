@@ -1,3 +1,4 @@
+import "./service-editorial-layout.css";
 import serviceReviews from "../service-reviews.json";
 import { serviceOperatingGuide } from "../service-operating-guide";
 import { notFound } from 'next/navigation';
@@ -167,7 +168,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
 
   return <>
     <Header />
-    <main className="fo-page fo-detail-page">
+    <main className="fo-page fo-detail-page service-editorial-page">
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Service', name: service.title, description: service.desc, url, areaServed: 'Worldwide', provider: { '@type': 'Organization', name: site.brand } }} />
 
       <section className="fo-detail-hero">
@@ -195,7 +196,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         </div>
       </section>
 
-      <nav className="fo-service-nav" aria-label="On this page">
+      <nav className="fo-service-nav service-layout-jumps" aria-label="On this page">
         <div className="container">
           <a href="#role-brief">Role brief</a>
           <a href="#scope">Scope</a>
@@ -205,7 +206,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           <a href="#questions">Questions</a>
           <a className="fo-service-nav-cta" href="/contact-us">Scope this role ↗</a>
         </div>
-      </nav>
+      <a href="#service-review-example">Review example</a></nav>
 
       <section className="fo-detail-body" id="role-brief">
         <div className="container">
@@ -257,7 +258,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
               {example && <><p>{example.intake}</p><p>{example.handoff}</p></>}
               {guide && <>
                 {example && <h3>{guide.title}</h3>}
-                <p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p><h3 data-assistant-review="">{review.title}</h3><p>{review.body}</p>
+                <p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p>
               </>}
             </section>
           )}
@@ -269,7 +270,13 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             <p><b>Pause the handoff</b> if nobody can explain the finish condition, examples conflict, access cannot be limited, or exceptions have no owner. Fixing those gaps before recruitment gives candidates a fairer work sample and managers a clearer review process.</p>
           </section>
 
-          <section className="article-section" id="kpis">
+          <section className="service-review-example" id="service-review-example" aria-labelledby="service-review-heading">
+        <div>
+          <h2 id="service-review-heading" data-assistant-review="">{review.title}</h2>
+          <p>{review.body}</p>
+        </div>
+      </section>
+      <section className="article-section" id="kpis">
             <p className="fo-eyebrow fo-eyebrow--plain">KPIs and review cadence</p>
             <h2>Measure output and control, not online presence.</h2>
             <div className="comparison-table" aria-label={`${service.title} KPI review table`}>
