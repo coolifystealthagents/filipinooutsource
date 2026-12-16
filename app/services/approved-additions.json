@@ -1,0 +1,599 @@
+{
+  "directoryTitle": "Remote specialists by workflow",
+  "categories": [
+    {
+      "id": "approved-1",
+      "label": "Campaign operations"
+    },
+    {
+      "id": "approved-2",
+      "label": "Team and client operations"
+    },
+    {
+      "id": "approved-3",
+      "label": "Service desks"
+    }
+  ],
+  "services": [
+    {
+      "slug": "outsource-seo-to-the-philippines",
+      "title": "Outsourced SEO Support",
+      "category": "Campaign operations",
+      "image": "/approved-service-photos/outsource-seo-to-the-philippines.webp",
+      "alt": "Remote specialist reviewing a website at a desk",
+      "summary": "Coordinate briefs, page checks and search reporting for an approved SEO program.",
+      "problem": "Keyword targets and page changes often live in separate sheets. Link each recommendation to its source, owner and rollout status.",
+      "scope": [
+        "Who we serve",
+        "Outsourced SEO tasks we handle",
+        "Engagement models and onboarding steps"
+      ],
+      "inputs": [
+        "Approved site access",
+        "Search objectives and page list",
+        "Editorial and technical reviewers"
+      ],
+      "outputs": [
+        "Keyword and page mapping workbook",
+        "Issue and publication tracker",
+        "Source-based reporting brief"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm which pages and metrics are in scope and record the reporting dates"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Prepare page checks and content tickets from approved keyword themes"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Give the site owner the suggested action, evidence, and release dependency"
+        }
+      ],
+      "boundary": "The publisher approves page edits and final claims. Performance depends on many factors and no ranking is guaranteed.",
+      "handoff": "Give the site owner the suggested action, evidence, and release dependency",
+      "example": "A product page is assigned the same query as an existing guide. Show both URLs and the search intent to the editor and document which page owns each purpose.",
+      "faq": [
+        {
+          "question": "Will SEO support include implementation?",
+          "answer": "Only for scoped CMS changes approved by the owner. Recommendations requiring technical access or platform changes go to the appropriate reviewer."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the approved site access. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss outsourced seo support",
+      "closeTitle": "Outsourced SEO Support",
+      "closeBody": "Bring a current request, the approved site access, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/digital-marketing-support",
+        "label": "Related: Digital marketing support"
+      }
+    },
+    {
+      "slug": "outsourced-social-media-management-philippines",
+      "title": "Social Media Account Management",
+      "category": "Campaign operations",
+      "image": "/approved-service-photos/outsourced-social-media-management-philippines.webp",
+      "alt": "Remote colleague reviewing a planned publishing schedule",
+      "summary": "Maintain an approved content calendar, coordinate publication and route audience follow-up.",
+      "problem": "A post can be approved for one channel or date and incorrectly carried to another. Keep the calendar and the versioned approval record together.",
+      "scope": [
+        "Scope: Content calendar planning, post creation and scheduling, community engagement, and basic performance tracking across your chosen platforms",
+        "Workflow: Brand voice onboarding, monthly calendar approval, scheduled publishing, and a defined response process for comments and messages",
+        "Reporting: Monthly performance summary covering posts published, engagement trends, and recommended adjustments"
+      ],
+      "inputs": [
+        "Brand voice notes and channel list",
+        "Media and copy approvals",
+        "Escalation owner"
+      ],
+      "outputs": [
+        "Channel calendar with status",
+        "Approved publication queue",
+        "Response and escalation log"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm audience, timing and brand-review rules"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Prepare channel-ready posts and flag sensitive replies"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Publish only with the agreed permissions and reconcile issues with the owner"
+        }
+      ],
+      "boundary": "The client approves public statements, crisis responses, and policy exceptions.",
+      "handoff": "Publish only with the agreed permissions and reconcile issues with the owner",
+      "example": "A partner postpones a launch after posts have been scheduled. Pause the queued posts and confirm the new release window with the campaign lead.",
+      "faq": [
+        {
+          "question": "Can your team reply to comments?",
+          "answer": "Yes for agreed routine replies. Complaints, legal issues and promises go to the designated reviewer."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the brand voice notes and channel list. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss social media account management",
+      "closeTitle": "Social Media Account Management",
+      "closeBody": "Bring a current request, the brand voice notes and channel list, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/digital-marketing-support",
+        "label": "Related: Digital marketing support"
+      }
+    },
+    {
+      "slug": "outsourced-ppc-campaign-management-support-philippines",
+      "title": "PPC Campaign Support",
+      "category": "Campaign operations",
+      "image": "/approved-service-photos/outsourced-ppc-campaign-management-support-philippines.webp",
+      "alt": "Marketing specialist preparing planning notes beside a laptop",
+      "summary": "Coordinate approved ad campaign setup, checks and performance reporting.",
+      "problem": "A report can show clicks growing while conversions are attributed under a changed event definition. Record the date, event and attribution basis before comparing performance.",
+      "scope": [
+        "Ad Group Structure and Campaign Setup Support",
+        "Weekly Spend and Conversion Reporting",
+        "Optimization Task Log and Account Access Protocols"
+      ],
+      "inputs": [
+        "Campaign brief and approved budget",
+        "Ad accounts and tracking rules",
+        "Approval and billing owners"
+      ],
+      "outputs": [
+        "Setup checklist and ad inventory",
+        "Spend and performance reporting",
+        "Exception and approval queue"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm audience, naming, budget and tracked events"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Check creative, landing links and approved campaign settings"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Share delivery and reporting gaps with the campaign owner"
+        }
+      ],
+      "boundary": "Your marketing owner approves spend and claims. The support team never guarantees results or changes budget without permission.",
+      "handoff": "Share delivery and reporting gaps with the campaign owner",
+      "example": "An ad preview points to an outdated page. Hold the affected variant and show the approved destination and tracking details to the owner.",
+      "faq": [
+        {
+          "question": "Can the team change daily budgets?",
+          "answer": "Only if an explicit delegation permits it within agreed limits. Other budget changes require the owner."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the campaign brief and approved budget. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss ppc campaign support",
+      "closeTitle": "PPC Campaign Support",
+      "closeBody": "Bring a current request, the campaign brief and approved budget, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/digital-marketing-support",
+        "label": "Related: Digital marketing support"
+      }
+    },
+    {
+      "slug": "remote-email-marketing-philippines",
+      "title": "Email Campaign Operations",
+      "category": "Campaign operations",
+      "image": "/approved-service-photos/remote-email-marketing-philippines.webp",
+      "alt": "Remote assistant using a laptop and notebook in a work area",
+      "summary": "Prepare approved email campaigns, segments, automation checks and post-send reporting.",
+      "problem": "A list update can change both the intended audience and the consent basis of an automated message. Keep suppression status and release approval close to each run.",
+      "scope": [
+        "Scope: Email copywriting and layout, list segmentation, nurture sequence setup, and scheduling inside your existing email platform",
+        "Workflow: Campaign brief, draft review and approval, test sends, launch, and iteration based on results",
+        "Reporting: Per-campaign summary of delivery, open, click, and unsubscribe metrics with next-step recommendations"
+      ],
+      "inputs": [
+        "Segmentation and consent rules",
+        "Approved content and automation brief",
+        "Sending account and review owners"
+      ],
+      "outputs": [
+        "Campaign and segment register",
+        "Pre-send QA and automation test log",
+        "Delivery and response report"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm opted-in audience, suppressions and message objectives"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Prepare the sequence and test links, dynamic fields and exits"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Route approvals, release the authorized version, and track delivery anomalies"
+        }
+      ],
+      "boundary": "The client owns sender policy, audience eligibility and sending decisions. Authentication changes require the domain administrator.",
+      "handoff": "Route approvals, release the authorized version, and track delivery anomalies",
+      "example": "A welcome sequence includes users who opted out in a connected tool. Stop the send, reconcile the suppression source, and ask the owner to approve the corrected audience.",
+      "faq": [
+        {
+          "question": "Can the team build automations and segments?",
+          "answer": "Yes within the approved tool and data scope. Test trigger, qualifying segment, exits, and suppression before activation."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the segmentation and consent rules. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss email campaign operations",
+      "closeTitle": "Email Campaign Operations",
+      "closeBody": "Bring a current request, the segmentation and consent rules, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/digital-marketing-support",
+        "label": "Related: Digital marketing support"
+      }
+    },
+    {
+      "slug": "it-helpdesk-outsourcing",
+      "title": "IT Helpdesk Outsourcing",
+      "category": "Service desks",
+      "image": "/approved-service-photos/it-helpdesk-outsourcing.webp",
+      "alt": "Support coordinator working at a laptop during a remote call",
+      "summary": "Staff agreed helpdesk coverage, triage new requests, and route technical issues to the responsible specialists.",
+      "problem": "An incident ticket needs enough verified context for the next responder while keeping credentials and unrelated personal information out of the record.",
+      "scope": [
+        "Tier 1 and Tier 2 coverage model",
+        "Phone, chat, email and remote support channels",
+        "Overnight and weekend staffing and escalation workflow"
+      ],
+      "inputs": [
+        "Coverage schedule and authorized queue",
+        "Customer verification and severity rules",
+        "Technical and security contacts"
+      ],
+      "outputs": [
+        "Assigned ticket and escalation queue",
+        "Coverage handoff and status log",
+        "Knowledge-base improvement notes"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm coverage hours and supported issue types"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Use approved diagnostic and verification scripts for designated first-line tasks"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Route incidents with steps already attempted and a named responder"
+        }
+      ],
+      "boundary": "Technical owners approve system changes and security teams own incident response. Extended coverage is agreed before staffing.",
+      "handoff": "Route incidents with steps already attempted and a named responder",
+      "example": "A caller reports an account problem and offers a password. Decline the credential, use the approved identity process, and route the problem to the account admin.",
+      "faq": [
+        {
+          "question": "Is round-the-clock coverage available?",
+          "answer": "A 24-hour coverage plan can be scoped. Start dates, hours, issue types and escalation staffing depend on the agreed plan."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the coverage schedule and authorized queue. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss it helpdesk outsourcing",
+      "closeTitle": "IT Helpdesk Outsourcing",
+      "closeBody": "Bring a current request, the coverage schedule and authorized queue, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/customer-support-operations",
+        "label": "Related: Customer support operations"
+      }
+    },
+    {
+      "slug": "client-success-administrator-outsourcing",
+      "title": "Client Success Administration",
+      "category": "Team and client operations",
+      "image": "/approved-service-photos/client-success-administrator-outsourcing.webp",
+      "alt": "Client support coordinator checking records beside a computer",
+      "summary": "Coordinate onboarding milestones, customer check-ins, and follow-up records for account owners.",
+      "problem": "A customer may complete a training appointment while a required configuration remains pending. Track both milestones to show owners what is actually ready.",
+      "scope": [
+        "Client relationship maintenance duties",
+        "Alignment of offerings with client goals",
+        "Account follow-up and coordination"
+      ],
+      "inputs": [
+        "Account list and onboarding checklist",
+        "Approved messages and response cadence",
+        "Escalation and renewal owners"
+      ],
+      "outputs": [
+        "Milestone tracker and check-in schedule",
+        "Customer action log",
+        "Handoff for risk or renewal discussions"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Define delivery milestones and named owners"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Schedule check-ins and update records from approved sources"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Flag overdue actions and route sensitive customer requests"
+        }
+      ],
+      "boundary": "Account owners set customer commitments, contract changes and commercial terms.",
+      "handoff": "Flag overdue actions and route sensitive customer requests",
+      "example": "A customer asks to move a renewal to a different term during onboarding. Capture the request and route it to the account owner without agreeing to terms.",
+      "faq": [
+        {
+          "question": "Can the team own client communications?",
+          "answer": "It can send approved routine updates under agreed rules. Account owners retain commercial and sensitive communications."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the account list and onboarding checklist. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss client success administration",
+      "closeTitle": "Client Success Administration",
+      "closeBody": "Bring a current request, the account list and onboarding checklist, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "payroll-outsourcing-philippines",
+      "title": "Payroll Operations Support",
+      "category": "Team and client operations",
+      "image": "/approved-service-photos/payroll-outsourcing-philippines.webp",
+      "alt": "Remote operations colleague checking figures at a desk",
+      "summary": "Prepare payroll inputs, reconcile administrative records and organize a review-ready pay-period handoff.",
+      "problem": "A pay-period spreadsheet can contain a time entry already corrected in another file. Reconcile the source versions before an amount reaches payroll review.",
+      "scope": [
+        "Payroll Processing Workflow",
+        "Statutory Compliance & Remittances",
+        "Pricing & Onboarding"
+      ],
+      "inputs": [
+        "Pay periods and authorized source records",
+        "Approved change templates",
+        "Payroll reviewer and cutoff"
+      ],
+      "outputs": [
+        "Validated payroll input workbook",
+        "Adjustment and exception record",
+        "Payroll approval handoff"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm period, employer entity and source owners"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Compare authorized time and change records and log conflicts"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Freeze the reviewed batch and hand unresolved items to payroll"
+        }
+      ],
+      "boundary": "The employer or payroll provider approves rates, deductions, filings and payment release.",
+      "handoff": "Freeze the reviewed batch and hand unresolved items to payroll",
+      "example": "One employee appears with a late correction after cut-off. Keep the original batch unchanged and ask the payroll owner whether to assign the adjustment to the current cycle.",
+      "faq": [
+        {
+          "question": "Can the team release payroll or make tax determinations?",
+          "answer": "Those actions remain with the employer and qualified payroll specialists. The support service prepares records and tracks decisions."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the pay periods and authorized source records. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss payroll operations support",
+      "closeTitle": "Payroll Operations Support",
+      "closeBody": "Bring a current request, the pay periods and authorized source records, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "remote-contract-administration-philippines",
+      "title": "Contract Administration Support",
+      "category": "Team and client operations",
+      "image": "/approved-service-photos/remote-contract-administration-philippines.webp",
+      "alt": "Remote specialist reviewing documents at a workstation",
+      "summary": "Maintain contract records, renewal reminders and routing for approvals under your legal and procurement process.",
+      "problem": "A renewal deadline can be missed when it is kept only in an email chain. Use the signed agreement and authorized interpretation to record dates and owner actions.",
+      "scope": [
+        "Contract tracking, renewals and deadline monitoring",
+        "Document filing and version control",
+        "Vendor and customer contract record maintenance"
+      ],
+      "inputs": [
+        "Contract repository and access rules",
+        "Renewal and approval policy",
+        "Legal and procurement owners"
+      ],
+      "outputs": [
+        "Versioned renewal and obligation register",
+        "Pending review and signature tracker",
+        "Documented vendor handoff"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Identify authoritative contracts and record responsible owners"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Capture dates using approved definitions and flag conflicts for review"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Route contract decisions and verify that the signed copy is stored"
+        }
+      ],
+      "boundary": "Authorized counsel interprets legal terms. Approvers decide spend and sign contracts.",
+      "handoff": "Route contract decisions and verify that the signed copy is stored",
+      "example": "A downloaded agreement and a signed addendum list different notice periods. Flag the conflict to counsel before updating the renewal schedule.",
+      "faq": [
+        {
+          "question": "Can an administrator negotiate or execute a contract?",
+          "answer": "The role coordinates approved records, deadlines and reviews. Authorized commercial and legal owners negotiate or sign."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the contract repository and access rules. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss contract administration support",
+      "closeTitle": "Contract Administration Support",
+      "closeBody": "Bring a current request, the contract repository and access rules, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "project-manager-outsourcing",
+      "title": "Remote Project Coordination",
+      "category": "Team and client operations",
+      "image": "/approved-service-photos/project-manager-outsourcing.webp",
+      "alt": "Project support colleague reviewing a work plan at a desk",
+      "summary": "Coordinate deadlines, dependencies and owner updates for projects led by your team.",
+      "problem": "A task can be marked on track by one team even though another has not delivered its prerequisite. Track the connection and the owner who can clear it.",
+      "scope": [
+        "Project Coordination & Scheduling Support",
+        "Task Tracking, Reporting & Stakeholder Follow-ups",
+        "Onboarding, Management & Replacement Options for Dedicated Remote Staff"
+      ],
+      "inputs": [
+        "Project brief and milestones",
+        "Working tracker and dependency rules",
+        "Sponsor and workstream owners"
+      ],
+      "outputs": [
+        "Updated plan and owner register",
+        "Milestone and exception notes",
+        "Decision and handoff log"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Set a consistent milestone and blocker format"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Collect owner updates and link overlooked dependencies"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Send the sponsor a decision list and record accepted handoffs"
+        }
+      ],
+      "boundary": "The sponsor approves scope, staffing and project decisions. Coordinators organize the process and follow-through.",
+      "handoff": "Send the sponsor a decision list and record accepted handoffs",
+      "example": "A launch review remains booked while an asset still awaits approval. Record the dependency and ask the sponsor whether to postpone the review or change its purpose.",
+      "faq": [
+        {
+          "question": "Does this replace an internal project lead?",
+          "answer": "The service supports that lead with tracking, coordination and reporting. The project sponsor appoints decision owners."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the project brief and milestones. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss remote project coordination",
+      "closeTitle": "Remote Project Coordination",
+      "closeBody": "Bring a current request, the project brief and milestones, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "outbound-customer-care-calling",
+      "title": "Outbound Customer Care",
+      "category": "Service desks",
+      "image": "/approved-service-photos/outbound-customer-care-calling.webp",
+      "alt": "Customer operations colleague on a call with written notes",
+      "summary": "Contact customers through approved channels, capture outcomes and hand off cases needing decisions.",
+      "problem": "Outbound follow-up can repeat an earlier promise if the caller cannot see the relevant history. Verify status and approved wording before placing the call.",
+      "scope": [
+        "Outbound call objectives and workflows",
+        "Agent communication skills screening",
+        "Call information capture and reporting"
+      ],
+      "inputs": [
+        "Approved outreach list and scripts",
+        "Permitted contact channels and history",
+        "Customer resolution owner"
+      ],
+      "outputs": [
+        "Contact attempt and outcome log",
+        "Follow-up queue",
+        "Case handoff with owner and due date"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm the audience and purpose against contact rules"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Record outreach outcomes and what the customer needs next"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Route unexpected issues and confirm ownership before closing the record"
+        }
+      ],
+      "boundary": "Customer policy, credits and material commitments remain with the authorized account owner.",
+      "handoff": "Route unexpected issues and confirm ownership before closing the record",
+      "example": "A customer asks for a replacement during a follow-up call. Record the request and order context, then send it to the fulfillment owner before promising a replacement.",
+      "faq": [
+        {
+          "question": "Can the caller make sales offers or authorize refunds?",
+          "answer": "Only documented routine actions are performed. Sales offers, refunds or policy exceptions require the appropriate client authorization."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the approved outreach list and scripts. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss outbound customer care",
+      "closeTitle": "Outbound Customer Care",
+      "closeBody": "Bring a current request, the approved outreach list and scripts, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/customer-support-operations",
+        "label": "Related: Customer support operations"
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { additionalServices, ApprovedServicePage, approvedServiceMetadata } from "../approved-additions";
 import "./service-editorial-layout.css";
 import serviceReviews from "../service-reviews.json";
 import { serviceOperatingGuide } from "../service-operating-guide";
@@ -136,11 +137,14 @@ const roleProfiles: Record<string, RoleProfile> = {
 };
 
 export function generateStaticParams() {
-  return fleetServices.map((service) => ({ slug: service.slug }));
+  return [...fleetServices.map((service) => ({ slug: service.slug })), ...additionalServices.map((service) => ({ slug: service.slug }))];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const approved = additionalServices.find((service) => service.slug === slug);
+  if (approved) return approvedServiceMetadata(approved);
+
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return { title: 'Not found' };
   return { title: service.title, description: service.desc, alternates: { canonical: `/services/${slug}` } };
@@ -148,6 +152,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function Service({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const approved = additionalServices.find((service) => service.slug === slug);
+  if (approved) return <><Header /><ApprovedServicePage service={approved} /><Footer /></>;
+
   const guide = serviceOperatingGuide[slug];
   const review = serviceReviews[slug as keyof typeof serviceReviews];
 

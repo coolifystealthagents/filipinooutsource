@@ -1,3 +1,4 @@
+import { ApprovedServiceDirectory } from "./approved-additions";
 import type { CSSProperties } from 'react';
 import { Header, Footer, PageHero, SectionHead, CTA } from '../components';
 import { catalog } from '../design-content';
@@ -109,7 +110,8 @@ export default function Services() {
           </div>
         </section>
 
-        <section className="fo-section fo-section--sand">
+        <ApprovedServiceDirectory />
+  <section className="fo-section fo-section--sand">
           <div className="container">
             <SectionHead
               eyebrow="A useful brief"
