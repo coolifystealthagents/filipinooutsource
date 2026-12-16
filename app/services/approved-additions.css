@@ -32,3 +32,7 @@
 .approved-chat-frame,.approved-executive-frame,.approved-team-frame { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; gap: clamp(1.4rem,4vw,4rem); min-width: 0; }
 .approved-service-page .section-rule { padding-block: 2rem; }
 @media(max-width: 760px) { .approved-chat-frame,.approved-executive-frame,.approved-team-frame { grid-template-columns: minmax(0, 1fr); } }
+
+.approved-service-page .fo-detail-hero :is(.eyebrow, .text-link) {
+  color: #b7eadb;
+}
