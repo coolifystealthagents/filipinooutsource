@@ -18,7 +18,8 @@ export default function Research() {
   const archive = researchPosts.slice(featured.length);
   const clusters = Array.from(new Set(archive.map((post) => post.cluster)));
 
-  return (
+  if (!researchPosts.length) return <><Header/><main><div style={{maxWidth:1080,margin:"0 auto",padding:"60px 5% 0"}}><h1 style={{fontSize:"clamp(34px,5vw,56px)",lineHeight:1.17}}>Research</h1><p style={{marginTop:18,fontSize:18,lineHeight:1.6}}>We checked 21 job ads in the Philippines. We found “Google Workspace” in 4 and “Slack” in 1. Here is what those words can tell us about the work.</p></div><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/philippines-remote-team-productivity-tools\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(51, 71, 90);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/philippines-remote-team-productivity-tools.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:'Space Grotesk', Manrope, system-ui, sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Which tools do Philippine virtual assistant ads mention?</strong><span>Read the study &rarr;</span></span></a></div>"}} /></main><Footer/></>;
+return (
     <>
       <Header />
       <main className="fo-page fo-index-page">
@@ -30,7 +31,7 @@ export default function Research() {
           imageAlt="Colleagues preparing a research report with charts"
           imageCaption="Read the evidence before you choose the role."
           actions={<a className="fo-btn fo-btn--ghost" href="/blog">Read the practical guides ↗</a>}
-        />
+        /><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/philippines-remote-team-productivity-tools\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(51, 71, 90);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/philippines-remote-team-productivity-tools.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:'Space Grotesk', Manrope, system-ui, sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Which tools do Philippine virtual assistant ads mention?</strong><span>Read the study &rarr;</span></span></a></div>"}} />
 
         <section className="fo-section">
           <div className="container">
