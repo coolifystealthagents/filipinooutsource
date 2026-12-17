@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/2026-12-17/before-offshoring-companies-philippines.md",
+  "before_sha256": "691837336bb22c3998717e4bb340c3a449a231ba6ac77789bcc937eeab39652d",
+  "audit_path": "publishing/humanizer/offshoring-companies-philippines-audit.md",
+  "final_sha256": "bec57cec6037a8d4f9f9ab27d6903377618de90697454a702c70c1641e41ae71",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "offshoring companies philippines",
+    "Introduction to offshoring in the Philippines",
+    "Types of offshoring services available",
+    "Benefits of offshoring to the Philippines",
+    "Key companies and service providers",
+    "Overview of top offshoring companies in the Philippines",
+    "Challenges and considerations in offshoring",
+    "Future trends in Philippine offshoring"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
