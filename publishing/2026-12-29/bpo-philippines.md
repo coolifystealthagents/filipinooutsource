@@ -74,7 +74,7 @@ Many teams work at night to match hours in the West. That brings its own cost fo
 
 ## Community and Economic Impact
 
-The BPO sector is a big source of jobs. It pays wages to millions of staff. Those staff spend cash on rent, food, rides, and family needs.
+The BPO sector is a big source of jobs. It pays wages to roughly 1.3 million staff, based on a 2024 Wikipedia estimate. Those staff spend cash on rent, food, rides, and family needs.
 
 That spend helps nearby shops, food stalls, and local firms. The sector also sells work to firms in other lands. That brings new cash into the country.
 

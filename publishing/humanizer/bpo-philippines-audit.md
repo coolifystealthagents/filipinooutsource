@@ -6,8 +6,9 @@ Source: the saved pre-edit draft `publishing/2026-12-29/before-bpo-philippines.m
 
 ## Metrics (humanizer_gate.metrics)
 - Before: 1,135 prose words, 79 sentences, average 14.37 words per sentence, estimated grade 9.54, 8 sentences over 25 words.
-- After: 1,171 prose words, 112 sentences, average 10.46 words per sentence, estimated grade 3.24, 0 sentences over 25 words. Total article words including headings and table: 1,332, inside the 1,100 to 1,700 sheet range.
+- After: 1,176 prose words, 112 sentences, average 10.50 words per sentence, estimated grade 3.32, 0 sentences over 25 words. Total article words including headings and table: 1,370, inside the 1,100 to 1,700 sheet range.
 - Every body paragraph has 2 or 3 sentences. No em dashes or en dashes.
+- Audit-feedback repair on 2026-12-30: replaced the unsupported line "It pays wages to millions of staff" in Community and Economic Impact with "It pays wages to roughly 1.3 million staff, based on a 2024 Wikipedia estimate." The cited 2024 estimate matches the roughly 1.3 million staff figure already used in Industry Growth and keeps it separate from IBPAP's 1.9 million talent-pool count. The sentence still fits the 25-word limit, and the paragraph stays at three sentences.
 
 ## Tells marked in the audit pass
 - Long stacked sentences (over 25 words) in the intro, services, growth, impact, and community sections hid several ideas in one breath. Split each into two or three short sentences with one idea per sentence.
@@ -38,3 +39,4 @@ Source: the saved pre-edit draft `publishing/2026-12-29/before-bpo-philippines.m
 ## Fact preservation
 - All names, dates, dollar figures, worker counts, laws, and link targets match the before draft: IBPAP 1.9 million and $40 billion, Roadmap 2028 $59 billion, Can You HackIT 2026, $38.7 billion and 1.3 million (2024, Wikipedia), 101,000 (2004), over 930,000 (Q1 2014), SYKES 1997, Special Economic Zone Act 1995, Republic Act 11927, 2012 Asian Development Bank report, PEZA, DOLE, TESDA, r/BPOinPH, and https://filipinooutsource.com/services/executive-assistance.
 - The service table stays labeled as an illustrative example. No prices, survey results, quotes, or new claims were added.
+- The 2026-12-30 repair removes the unsupported "millions of staff" multiplier and replaces it with the already cited 2024 Wikipedia estimate of roughly 1.3 million staff. It does not treat IBPAP's 1.9 million talent-pool figure as a worker count or mix the two definitions.

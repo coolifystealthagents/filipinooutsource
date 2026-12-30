@@ -64,7 +64,7 @@ export const december29BlogDetails: Record<string, any> = {
       {
         "title": "Community and Economic Impact",
         "paragraphs": [
-          "The BPO sector is a big source of jobs. It pays wages to millions of staff. Those staff spend cash on rent, food, rides, and family needs.",
+          "The BPO sector is a big source of jobs. It pays wages to roughly 1.3 million staff, based on a 2024 Wikipedia estimate. Those staff spend cash on rent, food, rides, and family needs.",
           "That spend helps nearby shops, food stalls, and local firms. The sector also sells work to firms in other lands. That brings new cash into the country.",
           "The national plan lists BPO as a top growth area. The gains are not shared by all.",
           "A 2012 Asian Development Bank report found a weak link between job growth and the wider public, per Wikipedia. That doubt still shapes the talk. People still ask how much BPO growth helps those far from big cities.",

@@ -4,7 +4,7 @@
   "before_path": "publishing/2026-12-29/before-bpo-philippines.md",
   "before_sha256": "d2210fd5965151357b8be601defdae63b1a5ded47406dd78447ee7309cc7e8c6",
   "audit_path": "publishing/humanizer/bpo-philippines-audit.md",
-  "final_sha256": "55b6acb6c14595a4111cb6280fbd7b901c89ac97e82ef1faf748bde5180d2ae2",
+  "final_sha256": "217c5394b847600ed3d3b733820fc35078e98549ceca6c0fe40cc46436f7604a",
   "passes": [
     "humanize",
     "audit",
