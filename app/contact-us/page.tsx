@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import StandardContactForm from './StandardContactForm';
 import { Header, Footer } from '../components';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = {
   title: { absolute: 'Contact Filipino Outsource | Build Your Philippines-Based Team' },
@@ -54,5 +56,6 @@ export default function ContactUs() {
     <section className="contact-trust-section contact-why" aria-labelledby="contact-why-title"><div className="container contact-why-grid"><div className="contact-why-media contact-agent-portrait"><img src="/stealth-agents-hero-assistant.webp" alt="Stealth Agents executive assistant working from a professional office" width="640" height="720" /><div className="contact-why-note"><strong>Dedicated support</strong><span>One role, clear ownership, consistent context</span></div></div><div className="contact-section-heading"><p className="contact-trust-kicker dark">Built for continuity</p><h2 id="contact-why-title">Why dedicated, full-time agents work differently</h2><p>Recurring work becomes easier to manage when one person learns the systems, examples, exceptions, and people behind it. A dedicated Filipino team member can build that context while your manager keeps control of approvals and sensitive decisions.</p><p>During the call, we will narrow the first workflow, identify access boundaries, and outline a review rhythm your team can maintain.</p><a className="contact-inline-cta" href="#contactPageForm">Book my free consultation <span aria-hidden="true">↑</span></a></div></div></section>
 
     <section className="contact-final-cta" aria-labelledby="contact-final-title"><div className="container"><p className="contact-trust-kicker">Ready when you are</p><h2 id="contact-final-title">Turn your workload into a role someone can own.</h2><p>Share the work you want off your plate. We will prepare the next conversation around fit, handoff, and a clear first step.</p><a href="#contactPageForm">Book a free consultation</a></div></section>
-  </main><Footer /></>;
+  <TeamFilm page="contact" />
+</main><Footer /></>;
 }

@@ -4,6 +4,8 @@ import { Header, Footer, PageHero, SectionHead, CTA } from '../components';
 import { catalog } from '../design-content';
 import { servicePhotography } from '../service-photography';
 import styles from './roles.module.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata = { title: 'Services', alternates: { canonical: '/services' } };
 
@@ -157,7 +159,8 @@ export default function Services() {
         </section>
 
         <CTA />
-      </main>
+      <TeamFilm page="services" />
+</main>
       <Footer />
     </>
   );

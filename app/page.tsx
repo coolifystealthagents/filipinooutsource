@@ -5,6 +5,8 @@ import { site, blogPosts } from './data';
 import { catalog } from './design-content';
 import { editorialPhotography } from './editorial-photography';
 import { TestimonialsRail } from './booking-components';
+import TeamFilm from "./TeamFilm";
+
 
 export const metadata = { alternates: { canonical: '/' } };
 
@@ -321,7 +323,8 @@ export default function Home() {
             </div>
           </div>
         </section>
-      </main>
+      <TeamFilm page="home" />
+</main>
       <Footer />
     </>
   );
