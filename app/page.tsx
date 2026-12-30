@@ -240,11 +240,11 @@ export default function Home() {
           <div className="container fo-team">
             <figure className="fo-team-media" data-tilt data-tilt-strength="3">
               <img
-                src="/stealth-agents-team-bacolod.jpg"
-                alt="StealthAgents team outside the Bacolod City Government Center"
+                src="/section-images/M-PEOPLE-013.webp"
+                alt="Assistant meeting with colleagues"
                 loading="lazy"
               />
-              <figcaption>StealthAgents team, Bacolod City, Philippines</figcaption>
+              <figcaption>Team meeting at Stealth Agents</figcaption>
             </figure>
             <div className="fo-team-copy" data-reveal>
               <p className="fo-eyebrow">The people behind the work</p>
