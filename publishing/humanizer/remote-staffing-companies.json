@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/2026-12-30/before-remote-staffing-companies.md",
+  "before_sha256": "5bf14d14d0b45d5f4ce17ff906933ac9c8200fa919c79f32985ee274bbff9057",
+  "audit_path": "publishing/humanizer/remote-staffing-companies-audit.md",
+  "final_sha256": "c72d8ad0cb67862c2ab969723c68be3fd317a5a6903455c4c5614e0996464fba",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Remote Staffing Companies",
+    "Short answer",
+    "What to settle first",
+    "What Are Remote Staffing Companies?",
+    "Benefits of Using Remote Staffing Agencies",
+    "Comparison of remote staffing agencies by region and specialization",
+    "Examples of Staffing Agencies in the US",
+    "How to Choose a Remote Staffing Partner",
+    "Trends in Remote Work and Staffing"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
